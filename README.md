@@ -9,7 +9,7 @@ A console-based Hostel Management System developed in C++ for **CS-101 (Computin
 ## Group Members
 | Name | Registration # | GitHub |
 | :--- | :--- | :--- |
-| Ahmad Hassaan | 2026072 | `ahmadhassaan820-design |
+| Ahmad Hassaan | 2026072 | `ahmadhassaan820-design` |
 | Ahmad Mustafa Khan | 2026076 | `@ahmad-khan-00` |
 | Ali Babar | 2026098 | `@alibabar0247` |
 | Hamza Hanan | 2026243 | `@hamzagandapur` |
