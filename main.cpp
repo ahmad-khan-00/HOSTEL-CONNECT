@@ -1,5 +1,7 @@
 #include "config.h"
 #include "auth.h"
+#include "storage.h"
+#include "student.h"
 
 // Temporary placeholder portal loops (will be replaced by warden.h, student.h, maintenance.h in Step 4)
 void runTempWardenPortal(int roomGrid[][ROOMS_PER_FLOOR]) {
